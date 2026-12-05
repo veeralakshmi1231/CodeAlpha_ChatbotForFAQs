@@ -1,0 +1,153 @@
+[
+    {
+    "category": "Admission",
+    "question": "How can I apply for college admission?",
+    "answer": "You can apply for college admission through the official college admission portal or by visiting the college admission office."
+    },
+    {
+        "category": "Academics",
+        "question": "What courses are available?",
+        "answer": "The college offers undergraduate and postgraduate programs in various departments."
+    },
+    {
+        "category": "Academics",
+        "question": "What are the college working hours?",
+        "answer": "The regular college working hours are from 9:00 AM to 4:00 PM."
+    },
+    {
+        "category": "Fees & Scholarships",
+        "question": "How can I pay my college fees?",
+        "answer": "You can pay your college fees through the college office or the available online payment facility."
+    },
+    {
+        "category":"Fees & Scholarships",
+        "question": "Are scholarships available?",
+        "answer": "Yes, eligible students can apply for various government and private scholarships."
+    },
+    {
+        "category": "Examinations",
+        "question": "How can I get my exam timetable?",
+        "answer": "The examination timetable will be published through the college notice board and official website."
+    },
+    {
+        "category": "Campus facilities",
+        "question": "Is there a library in the college?",
+        "answer": "Yes, the college provides library facilities for students and faculty members."
+    },
+    {
+        "category": "Student services",
+        "question": "How can I contact the college?",
+        "answer": "You can contact the college through its official website or administrative office."
+    },
+    {
+        "category": "Admission",
+        "question": "What documents are required for admission?",
+        "answer": "Generally, students need their mark sheets, transfer certificate, community certificate if applicable, and passport-size photographs."
+    },
+    {
+        "category": "Campus facilities",
+        "question": "Is hostel accommodation available?",
+        "answer": "Please contact the college administration to get information about hostel accommodation."
+    },
+    {
+        "category": "Placement & Careers",
+        "question": "Does the college provide placement opportunities?",
+        "answer": "The college provides placement support and career guidance through its placement cell."
+    },
+    {
+        "category": "Examinations",
+        "question": "How can I get my hall ticket?",
+        "answer": "Students can obtain their examination hall tickets through the college examination office or the official student portal."
+    },
+    {
+        "category": "Academics",
+        "question": "What is the attendance requirement?",
+        "answer": "Students must follow the minimum attendance requirements prescribed by their university and college."
+    },
+    {
+        "category": "Activities",
+        "question": "Are extracurricular activities available?",
+        "answer": "Yes, students can participate in cultural events, sports, clubs, and other extracurricular activities."
+    },
+    {
+        "category": "Campus facilities",
+        "question": "Does the college have a computer lab?",
+        "answer": "The college provides computer laboratory facilities for practical learning and academic activities."
+    },
+    {
+        "category": "Student services",
+        "question": "How can I get my ID card?",
+        "answer": "Students can contact the college administration to obtain their student identity cards."
+    },
+    {
+        "category":"Fees & Scholarships",
+        "question": "How can I apply for a scholarship?",
+        "answer": "Eligible students can apply through the relevant government scholarship portals or college scholarship office."
+    },
+    {
+        "category": "Examinations",
+        "question": "When do semester examinations take place?",
+        "answer": "Semester examination schedules are announced by the university and college examination department."
+    },
+    {
+        "category": "Campus facilities",
+        "question": "Is transportation available?",
+        "answer": "Please contact the college administration for information about available transportation facilities."
+    },
+    {
+        "category": "Academics",
+        "question": "Can I change my department?",
+        "answer": "Department change requests are subject to college and university rules. Contact the academic office for details."
+    },
+    {
+        "category": "Examinations",
+        "question": "How can I get my mark sheet?",
+        "answer": "Students can collect their mark sheets through the college examination office after results are published."
+    },
+    {
+        "category": "Activities",
+        "question": "Does the college organize industrial visits?",
+        "answer": "Industrial visits may be organized by departments to provide students with practical industry exposure."
+    },
+    {
+
+        "category": "Placement & Careers",
+        "question": "Are internships available for students?",
+        "answer": "Students can get internship guidance and opportunities through their departments and placement cell."
+    },
+    {
+        "category": "Student services",
+        "question": "How can I get a bonafide certificate?",
+        "answer": "You can request a bonafide certificate from the college administrative office."
+    },
+    {
+        "category": "Campus facilities",
+        "question": "Is there a canteen in the college?",
+        "answer": "Please contact the college administration for details about campus food and canteen facilities."
+    },
+    {
+        "category": "Activities",
+        "question": "How can I register for college events?",
+        "answer": "Students can register for college events through announcements, department coordinators, or official registration links."
+    },
+    {
+        "category": "Placement & Careers",
+        "question": "Does the college provide career guidance?",
+        "answer": "Students can contact the placement cell and department faculty for career guidance and professional development."
+    },
+    {
+        "category": "Academics",
+        "question": "How can I report a technical problem?",
+        "answer": "You can report technical problems to the concerned department or college IT support team."
+    },
+    {
+        "category": "Campus facilities",
+        "question": "Can students participate in sports?",
+        "answer": "Yes, students can participate in sports and physical education activities organized by the college."
+    },
+    {
+        "category": "Student services",
+        "question": "How can I get a transfer certificate?",
+        "answer": "You can apply for a transfer certificate through the college administrative office by following the required procedures."
+    }
+]

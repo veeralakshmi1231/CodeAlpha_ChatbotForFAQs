@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFAQ - College Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <h2>🎓 SmartFAQ</h2>
+            <p>College Virtual Assistant</p>
+            <span class="status">● Online</span>
+        </div>
+<button class="clear-btn" onclick="clearChat()">
+    🗑️ Clear Chat
+</button>
+        <div class="chat-box" id="chat-box">
+            <div class="category-section">
+
+    <h3>Explore Categories</h3>
+
+    <div class="category-buttons">
+
+        <button onclick="showCategory('Admission')">🎓 Admission</button>
+
+        <button onclick="showCategory('Academics')">📚 Academics</button>
+
+        <button onclick="showCategory('Fees & Scholarships')">💰 Fees</button>
+
+        <button onclick="showCategory('Campus Facilities')">🏢 Facilities</button>
+
+        <button onclick="showCategory('Placement & Careers')">💼 Careers</button>
+
+        <button onclick="showCategory('Examinations')">📝 Exams</button>
+
+        <button onclick="showCategory('Activities')">🎯 Activities</button>
+
+        <button onclick="showCategory('Student Services')">👩‍🎓 Student Services</button>
+
+    </div>
+
+</div>
+            <div class="suggestions">
+    <button onclick="askQuestion('How can I apply for college admission?')">🎓 Admissions</button>
+
+    <button onclick="askQuestion('What courses are available?')">📚 Courses</button>
+
+    <button onclick="askQuestion('Are scholarships available?')">🏆 Scholarships</button>
+
+    <button onclick="askQuestion('How can I pay my college fees?')">💰 Fees</button>
+</div>
+
+
+        </div>
+
+        <div class="chat-input">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Type your question here..."
+                autocomplete="off"
+            >
+
+            <button onclick="sendMessage()">Send ➤</button>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
